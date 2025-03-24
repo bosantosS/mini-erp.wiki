@@ -5,3 +5,4 @@
 # [Desarrollo y Contribución](https://github.com/bosantosS/mini-erp/wiki/Desarrollo-y-Contribuci%C3%B3n)
 # [Base de Datos](https://github.com/bosantosS/mini-erp/wiki/Base-de-Datos)
 # [API y Endpoints](https://github.com/bosantosS/mini-erp/wiki/API-y-Endpoints)
+# [Preguntas Frecuentes(FAQ)](https://github.com/bosantosS/mini-erp/wiki/Preguntas-Frecuentes-(FAQ))
