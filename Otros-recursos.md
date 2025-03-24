@@ -1,0 +1,13 @@
+# Referencias visuales
+
+- [Demo Vuexy](https://demos.pixinvent.com/vuexy-vuejs-laravel-admin-template/demo-3/apps/ecommerce/manage-review)
+![image](https://github.com/user-attachments/assets/498f4154-5c8c-4e1a-b141-6ed9c09d3e62)
+
+- [ERP STA PRISCILA - Vuexy implementación](https://www.santa-priscila.com.ec/exportaciones/informes/consultarConvalidacionKardex)
+![ERP STA PRISCILA](https://github.com/user-attachments/assets/0a23a7ac-23cb-47ce-bd2d-d60c92b70887)
+
+- [Demo ERP Camachaapp](https://erp.camanchacapp.cl/report/tax-summary#)
+![image](https://github.com/user-attachments/assets/2525b905-5c60-49ba-a6ac-66bd4e95499c)
+
+# Ejemplos de proformas sin ERP
+[Cotizacion 09122024095600.pdf](https://github.com/user-attachments/files/19413773/Cotizacion.09122024095600.pdf)
