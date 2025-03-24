@@ -6,3 +6,4 @@
 # [Base de Datos](https://github.com/bosantosS/mini-erp/wiki/Base-de-Datos)
 # [API y Endpoints](https://github.com/bosantosS/mini-erp/wiki/API-y-Endpoints)
 # [Preguntas Frecuentes(FAQ)](https://github.com/bosantosS/mini-erp/wiki/Preguntas-Frecuentes-(FAQ))
+# [Roadmap y Funcionalidades Futuras](https://github.com/bosantosS/mini-erp/wiki/Roadmap-y-Funcionalidades-Futuras)
