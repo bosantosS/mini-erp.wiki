@@ -1,4 +1,6 @@
-# 📄 Descripción: Guía para utilizar las funcionalidades del ERP.
+# 📄 Descripción
+
+Guía para utilizar las funcionalidades del ERP.
 
 Contenido sugerido:
 Cómo acceder al sistema
