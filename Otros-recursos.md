@@ -1,5 +1,8 @@
 # Referencias visuales
 
+- [ODOO](https://www.odoo.com/es_ES/app/accounting)
+![image](https://github.com/user-attachments/assets/3dac8248-9538-4612-ae6e-1a364327b85d)
+
 - [Demo Vuexy](https://demos.pixinvent.com/vuexy-vuejs-laravel-admin-template/demo-3/apps/ecommerce/manage-review)
 ![image](https://github.com/user-attachments/assets/498f4154-5c8c-4e1a-b141-6ed9c09d3e62)
 
@@ -25,3 +28,6 @@
 
 ## FICHA TÉCNICA ATS VER.2.26
 [Ficha Tecnica Transaccional Simplificado ATS.pdf](https://github.com/user-attachments/files/19413952/Ficha.Tecnica.Transaccional.Simplificado.ATS.pdf)
+
+## ODDO ECUADOR
+[Consideraciones por país:Ecuador](https://www.odoo.com/documentation/18.0/es_419/applications/finance/fiscal_localizations/ecuador.html)
